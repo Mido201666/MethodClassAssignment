@@ -1,0 +1,14 @@
+C:\Users\zahid\MathAssignment\bin\Debug\net10.0\MathAssignment.exe
+C:\Users\zahid\MathAssignment\bin\Debug\net10.0\MathAssignment.deps.json
+C:\Users\zahid\MathAssignment\bin\Debug\net10.0\MathAssignment.runtimeconfig.json
+C:\Users\zahid\MathAssignment\bin\Debug\net10.0\MathAssignment.dll
+C:\Users\zahid\MathAssignment\bin\Debug\net10.0\MathAssignment.pdb
+C:\Users\zahid\MathAssignment\obj\Debug\net10.0\MathAssignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zahid\MathAssignment\obj\Debug\net10.0\MathAssignment.AssemblyInfoInputs.cache
+C:\Users\zahid\MathAssignment\obj\Debug\net10.0\MathAssignment.AssemblyInfo.cs
+C:\Users\zahid\MathAssignment\obj\Debug\net10.0\MathAssignment.csproj.CoreCompileInputs.cache
+C:\Users\zahid\MathAssignment\obj\Debug\net10.0\MathAssignment.dll
+C:\Users\zahid\MathAssignment\obj\Debug\net10.0\refint\MathAssignment.dll
+C:\Users\zahid\MathAssignment\obj\Debug\net10.0\MathAssignment.pdb
+C:\Users\zahid\MathAssignment\obj\Debug\net10.0\MathAssignment.genruntimeconfig.cache
+C:\Users\zahid\MathAssignment\obj\Debug\net10.0\ref\MathAssignment.dll
